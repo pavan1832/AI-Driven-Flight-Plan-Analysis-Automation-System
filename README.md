@@ -28,3 +28,5 @@ This project is an AI-enhanced aviation operations tool designed to automate fli
 2. Run `npm run db:push` to set up the database schema.
 3. Run `npm run dev` to start the application.
 4. Upload a CSV file in the "Datasets" section to begin analysis.
+
+Live Demo: https://flight-plan-ai--lokpavanp.replit.app/
