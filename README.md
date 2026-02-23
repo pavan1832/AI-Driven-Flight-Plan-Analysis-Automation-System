@@ -3,6 +3,8 @@
 ## Project Overview
 This project is an AI-enhanced aviation operations tool designed to automate flight plan analysis, detect operational anomalies, and generate executive summaries. It replaces manual spreadsheet-based analysis with a structured, data-driven approach using Large Language Models (LLMs).
 
+The project is live at: https://flight-plan-ai--lokpavanp.replit.app/
+
 ## Core Features
 - **CSV Data Ingestion**: Seamlessly upload and store flight plan datasets.
 - **Automated Operational Metrics**: Computes key statistical indicators from raw flight data (fuel usage, altitudes, etc.).
